@@ -35,9 +35,6 @@ const Footer = () => (
         <a href={configuracion.redesSociales.facebook} target="_blank" rel="noreferrer">
           Facebook
         </a>
-        <a href={configuracion.redesSociales.instagram} target="_blank" rel="noreferrer">
-          Instagram
-        </a>
       </div>
     </div>
     <p className="footer-copy">© 2026 {informacionGeneral.nombre}</p>

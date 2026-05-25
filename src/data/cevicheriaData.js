@@ -90,6 +90,5 @@ export const configuracion = {
   whatsappMensaje: env.VITE_WHATSAPP_MESSAGE || '',
   redesSociales: {
     facebook: env.VITE_FACEBOOK_URL || '',
-    instagram: env.VITE_INSTAGRAM_URL || '',
   },
 }
