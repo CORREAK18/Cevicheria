@@ -82,7 +82,7 @@ const Consulta = () => {
           <p>{informacionGeneral.telefono}</p>
           <p>{informacionGeneral.email}</p>
           <div className="info-card">
-            <p>Delivery y recojo disponibles</p>
+            
             <span>Consultas por WhatsApp o llamada directa.</span>
           </div>
         </div>
