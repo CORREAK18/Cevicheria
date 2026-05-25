@@ -1,0 +1,10 @@
+.servicios .card-grid {
+  margin-top: 10px;
+}
+
+.dish-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}

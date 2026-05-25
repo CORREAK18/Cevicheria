@@ -1,0 +1,50 @@
+.consulta-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 28px;
+}
+
+.consulta-form {
+  display: grid;
+  gap: 16px;
+  background: var(--color-surface);
+  padding: 24px;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+}
+
+.consulta-form label {
+  display: grid;
+  gap: 6px;
+  font-weight: 600;
+}
+
+.consulta-form input,
+.consulta-form textarea {
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid var(--color-border);
+  font-family: 'Source Sans 3', sans-serif;
+}
+
+.form-success {
+  color: var(--color-primary);
+  font-weight: 600;
+}
+
+.consulta-info {
+  display: grid;
+  gap: 12px;
+}
+
+.info-card {
+  padding: 18px;
+  border-radius: var(--radius-md);
+  background: rgba(249, 115, 22, 0.12);
+}
+
+@media (max-width: 900px) {
+  .consulta-grid {
+    grid-template-columns: 1fr;
+  }
+}
