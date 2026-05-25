@@ -6,7 +6,7 @@ const Header = () => (
     <div className="container header-top">
       <img
         className="header-logo"
-        src="/imagenes/Cevicheria-logo.jpeg"
+        src={`${import.meta.env.BASE_URL}imagenes/Cevicheria-logo.jpeg`}
         alt={`${informacionGeneral.nombre} logo`}
       />
     </div>
